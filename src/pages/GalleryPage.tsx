@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { ArrowRight, Info } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 import { SERVICES } from '@/src/data/services';
 import { BUSINESS_INFO } from '@/src/data/business';
 import { SeoHead, buildBreadcrumbSchema } from '@/src/components/SeoHead';
@@ -37,16 +37,6 @@ export function GalleryPage() {
 
       <section className="bg-[#F3F6FA] py-14 sm:py-16 border-b border-[#DCE4EE]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="mb-8 bg-white border border-[#DCE4EE] rounded-xl p-4 sm:p-5 flex items-start gap-3 text-sm text-[#546375]">
-            <Info className="w-5 h-5 text-[#365E84] shrink-0 mt-0.5" aria-hidden="true" />
-            <p>
-              <strong className="text-[#162235]">Photography Note:</strong> The visual examples
-              below are illustrative representations of our five core drywall and metal stud
-              framing scopes. Completed field photos from specific Alpha Team jobs can be shared
-              during your estimate consultation upon request.
-            </p>
-          </div>
-
           <ProjectGalleryGrid showFilters />
         </div>
       </section>
