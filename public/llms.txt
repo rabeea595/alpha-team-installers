@@ -1,0 +1,36 @@
+# Alpha Team Installers & Finishers LLC
+
+> Drywall contractor based in Aloha, Oregon. Provides drywall repair and installation, high-level (Level 4 and 5) finishing, commercial metal stud framing, drywall remodels, and damage restoration across the Portland metro area within about 35 miles of Aloha. Monday to Saturday 8:00 AM to 6:00 PM; Sunday emergency calls.
+
+Business details: 4095 SW 173rd Ave, Aloha, OR 97007 | Phone (503) 607-5440 | Email alphateamor@gmail.com | Contact: Julio Armando Navarro Hernandez
+
+## Core pages
+- [Home](https://www.alphateamor.com/): Overview of the business, services and service area
+- [About Us](https://www.alphateamor.com/about-us/): Who we are and how we work
+- [Services](https://www.alphateamor.com/services/): All drywall services
+- [Service Areas](https://www.alphateamor.com/service-areas/): Cities we serve
+- [Gallery](https://www.alphateamor.com/gallery/): Project photography and finishes
+- [Contact Us](https://www.alphateamor.com/contact-us/): Request an estimate
+
+## Services
+- [Drywall Repair & Installation](https://www.alphateamor.com/services/drywall-repair-installation/): Patch and hole repair, crack repair, new board hanging, taping and texture matching
+- [Commercial Metal Stud Framing](https://www.alphateamor.com/services/commercial-metal-stud-framing/): Light-gauge steel framing and drywall for tenant improvements and commercial interiors
+- [High-Level Drywall Finishing](https://www.alphateamor.com/services/high-level-drywall-finishing/): Level 4 and Level 5 smooth finishes for paint-ready walls and ceilings
+- [Drywall Remodels](https://www.alphateamor.com/services/drywall-remodels/): Wall changes, additions, basements and room remodels
+- [Drywall Restoration](https://www.alphateamor.com/services/drywall-restoration/): Repair after water, fire or other damage
+
+## Service areas
+- [Portland](https://www.alphateamor.com/service-areas/portland/)
+- [Beaverton](https://www.alphateamor.com/service-areas/beaverton/)
+- [Hillsboro](https://www.alphateamor.com/service-areas/hillsboro/)
+- [Tigard](https://www.alphateamor.com/service-areas/tigard/)
+- [Lake Oswego](https://www.alphateamor.com/service-areas/lake-oswego/)
+- [Tualatin](https://www.alphateamor.com/service-areas/tualatin/)
+- [Wilsonville](https://www.alphateamor.com/service-areas/wilsonville/)
+- [West Linn](https://www.alphateamor.com/service-areas/west-linn/)
+- [Happy Valley](https://www.alphateamor.com/service-areas/happy-valley/)
+- [Oregon City](https://www.alphateamor.com/service-areas/oregon-city/)
+
+## Optional
+- [Blog](https://www.alphateamor.com/blog/): Drywall guides for homeowners and property managers
+- [Sitemap](https://www.alphateamor.com/sitemap.xml)

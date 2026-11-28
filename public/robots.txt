@@ -1,0 +1,20 @@
+# robots.txt for https://www.alphateamor.com
+User-agent: *
+Allow: /
+Disallow: /wp-admin/
+Allow: /wp-admin/admin-ajax.php
+Disallow: /?s=
+Disallow: /search/
+Disallow: /thank-you/
+
+# AI / answer-engine crawlers (allowed so the business can be cited)
+User-agent: GPTBot
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://www.alphateamor.com/sitemap.xml
